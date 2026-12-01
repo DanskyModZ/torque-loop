@@ -4,10 +4,10 @@
   "description": "Torque Loop evolves ambiguous work into shipped, tested, serialized artifacts through evidence-gated loops.",
   "author": {
     "name": "Danny Gillespie",
-    "url": "https://github.com/Megaprompting"
+    "url": "https://github.com/DanskyModZ"
   },
-  "homepage": "https://github.com/Megaprompting/torque-loop",
-  "repository": "https://github.com/Megaprompting/torque-loop",
+  "homepage": "https://github.com/DanskyModZ/torque-loop",
+  "repository": "https://github.com/DanskyModZ/torque-loop",
   "license": "MIT",
   "keywords": [
     "workflow",
@@ -35,7 +35,7 @@
       "Run an evidence-gated evolve pass on this file.",
       "Attack this plan and patch only what fails."
     ],
-    "websiteURL": "https://github.com/Megaprompting/torque-loop",
+    "websiteURL": "https://github.com/DanskyModZ/torque-loop",
     "brandColor": "#111827"
   }
 }
